@@ -1,1 +1,2 @@
 # pfe-prediction-churn--Mame Awa Yombe DIOME(MIAGE CASA 2026/2027)
+-Stack technique : Python, Scitik-learn, FastAPI, Streamlit, Jira
